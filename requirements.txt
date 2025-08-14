@@ -1,0 +1,25 @@
+
+### `requirements.txt`
+
+```
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+sqlalchemy
+psycopg2-binary
+python-multipart
+google-generativeai
+openai
+pinecone-client
+PyPDF2
+python-docx
+aiofiles
+httpx
+scikit-learn
+numpy
+pytest
+pytest-asyncio
+```
+
+-----
